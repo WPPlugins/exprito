@@ -1,0 +1,80 @@
+#wpadminbar .quicklinks .exprito-toolbar-item > .ab-item {
+	align-items: center;
+	display: flex;
+	gap: 4px;
+	padding-inline: 7px;
+	position: relative;
+	white-space: nowrap;
+}
+
+#wpadminbar .exprito-toolbar-item .exprito-toolbar-icon {
+	color: inherit;
+	font-size: 17px;
+	height: 17px;
+	width: 17px;
+}
+
+#wpadminbar .exprito-toolbar-item .exprito-toolbar-count {
+	color: inherit;
+	font-variant-numeric: tabular-nums;
+}
+
+#wpadminbar .exprito-toolbar-item .exprito-toolbar-tooltip {
+	background: #1d2327;
+	border: 1px solid #50575e;
+	border-radius: 4px;
+	box-sizing: border-box;
+	color: #fff;
+	inset-block-start: 100%;
+	inset-inline-start: 0;
+	line-height: 1.45;
+	max-inline-size: 240px;
+	padding: 6px 8px;
+	position: absolute;
+	visibility: hidden;
+	white-space: normal;
+	width: max-content;
+	z-index: 2;
+}
+
+#wpadminbar .exprito-toolbar-item > .ab-item:not(.exprito-tooltip-dismissed):is(:hover, :focus-visible) .exprito-toolbar-tooltip {
+	visibility: visible;
+}
+
+#wpadminbar .exprito-toolbar-item .screen-reader-text {
+	clip-path: inset(50%);
+	height: 1px;
+	margin: -1px;
+	overflow: hidden;
+	position: absolute;
+	white-space: nowrap;
+	width: 1px;
+}
+
+#wpadminbar .exprito-toolbar-item .exprito-glyph {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	flex-shrink: 0;
+	line-height: 1;
+}
+
+#wpadminbar .exprito-toolbar-item .exprito-glyph::before {
+	content: "";
+	display: block;
+	width: 1em;
+	height: 1em;
+	font: inherit;
+	background-color: currentColor;
+	-webkit-mask: var(--exprito-symbol) center / contain no-repeat;
+	mask: var(--exprito-symbol) center / contain no-repeat;
+	forced-color-adjust: none;
+}
+
+#wpadminbar .exprito-toolbar-item .exprito-globe-glyph {
+	--exprito-symbol: url("icons/globe.svg");
+}
+
+#wpadminbar .exprito-toolbar-item .exprito-shield-glyph {
+	--exprito-symbol: url("icons/shield.svg");
+}
